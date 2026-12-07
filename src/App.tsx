@@ -99,7 +99,6 @@ const INS: Field[] = [
   { n: 'country', l: ['Country', 'الدولة'], req: true }, { n: 'spec', l: ['Specialization', 'التخصص'], req: true },
   { n: 'skills', l: ['Subjects / Skills', 'المواد / المهارات'] }, { n: 'exp', l: ['Teaching Experience', 'الخبرة التدريسية'] },
   { n: 'langs', l: ['Languages', 'اللغات'] }, { n: 'edu', l: ['Education & Qualifications', 'التعليم والمؤهلات'] },
-  { n: 'cv', l: ['CV (upload preview)', 'السيرة الذاتية (معاينة)'], t: 'file' }, { n: 'certs', l: ['Certificates (upload preview)', 'الشهادات (معاينة)'], t: 'file' },
   { n: 'url', l: ['Portfolio / LinkedIn URL', 'رابط الأعمال / لينكدإن'], t: 'url' }, sel('Preferred Format', 'النمط المفضل', P.map(p => p[1]), 'fmt'),
   { n: 'avail', l: ['Availability', 'التوفر'], full: true }, { n: 'notes', l: ['Additional Information', 'معلومات إضافية'], t: 'area', full: true }]
 const CON: Field[] = [

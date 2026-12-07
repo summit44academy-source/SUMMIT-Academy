@@ -119,7 +119,7 @@ function Footer() { const { i } = useL(); const t = useT(); return <footer><div 
   <div><Brand foot /></div>
   <div><h4>{t('dep_t')}</h4>{D.map(d => <Link key={d[2]} to="/departments">{d[2 + i]}</Link>)}</div>
   <div><h4>{t('n_prog')}</h4>{P.map(p => <Link key={p[1]} to="/programs">{p[1 + i]}</Link>)}</div>
-  <div><h4>{t('n_contact')}</h4><Link to="/contact">{t('wa')}</Link><Link to="/contact">{t('em')}</Link><Link to="/contact">Instagram · YouTube</Link></div>
+  <div><h4>{t('n_contact')}</h4><a href="tel:+201042930050">{i === 0 ? 'Phone' : 'الهاتف'}: +20 10 42930050</a><a href="https://wa.me/201065803534" target="_blank" rel="noopener noreferrer">WhatsApp: +20 10 65803534</a><a href="mailto:summit44academy@gmail.com">{i === 0 ? 'Email' : 'البريد'}: summit44academy@gmail.com</a><a href="https://www.facebook.com/profile.php?id=61596688270110" target="_blank" rel="noopener noreferrer">Facebook</a><Link to="/contact">Instagram · YouTube</Link></div>
   </div><div className="copy">© 2026 SUMMIT · {t('priv')} · {t('terms')}</div></footer> }
 
 export default function App() {
